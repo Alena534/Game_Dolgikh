@@ -5,8 +5,92 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Game_Dolgikh"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        
+            Title="Игра-кликер" Height="450" Width="800" MinHeight="450" MinWidth="800">
+    <Grid
+    Background="#FF424242">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1"/>
+            <ColumnDefinition Width="1"/>
+        </Grid.ColumnDefinitions>
+        <Border
+            BorderBrush="Black"
+            BorderThickness="1"
+            Margin="9,10,-396,10"
+            Background="#FFFDFDFD" Grid.Column="1">
+           
+            <Grid>
+                <Image
+                    Margin="10,10,10.2,185.4"
+                    Source="Image\knight.PNG"/>
+                <Label
+                    Content="Основные характеристики персонажа:"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    FontWeight="Bold"
+                    Margin="10, 0, 0, 160"/>
+                <Label
+                    x:Name="playerHealth"
+                    Content="Жизненные показатели: 100"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 130"/>
+                <Label
+                    x:Name="playerArmor"
+                    Content="Броня: 100"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 100"/>
+                <Label
+                    Content="Уровень: 1"
+                    x:Name="playerLevel"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 70" />
+                <Label
+                    x:Name="playerGlasses"
+                    Content="OnыT: 0"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 40"/>
+                <Label
+                    x:Name="playerMoney"
+                    Content="Монеты: 0"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 10"/>
+            </Grid>
+        </Border>
+        <Border
+            BorderBrush="Black"
+            BorderThickness="1"
+            Margin="404,10,-788,10"
+            Background="#FFFDFDFD"
+            Grid.Column="1"
+            MouseDown="AttackEnemy">
+
+            <Grid>
+                <Image
+                    Margin="10,10,10.2,185.4"
+                    Source="Image\monster.png"/>
+                <Label
+                    Content="Основные характеристики персонажа: "
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    FontWeight="Bold"
+                    Margin="10, 0, 0, 160"/>
+                <Label
+                    x:Name="emptyHealth"
+                    Content="Жизненные показатели: 100"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 130"/>
+                <Label
+                    x:Name="emptyArmor"
+                    Content="Броня: 100"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="10, 0, 0, 100"/>
+            </Grid>
+        </Border>
     </Grid>
 </Window>
